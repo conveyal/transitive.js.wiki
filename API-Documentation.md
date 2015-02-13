@@ -1,6 +1,22 @@
 
 ## API
 
+### Transitive(options)
+
+Creates a new Transitive instance. Options include:
+* `data` (Object) - the Transitive data object to render (see [example](https://github.com/conveyal/transitive.js/blob/master/test/data.js))
+* `styles` (Object) - styles to apply (see [example](https://github.com/conveyal/transitive.js/blob/master/test/styles.js))
+* `el` (Element) - the DOM element to render the main display to
+* `legendEl` (Element) - the DOM element to render the legend to
+* `drawGrid` (Boolean) - whether to draw a background grid (defaults to false)
+* `gridCellSize` (Number) - resolution of the grid in Spherical Mercator meters
+* `draggableTypes` (Array) - a list of network element types to enable dragging for
+* `initialBounds` (Array) - initial lon/lat bounds for the display expressed as `[[west, south], [east, north]]`
+* `displayMargins` (Object) - padding to apply to the initial rendered network within the display. Expressed in pixels for top/bottom/left/right
+* `mapboxId` (String) - an Mapbox tileset id for rendering background tiles (_Deprecated -- use Leaflet with Leaflet.TransitiveLayer_)
+* `zoomEnabled` (Boolean) - whether to enable the display's built-in zoom/pan functionality (defaults to true)
+* `autoResize` (Boolean) - whether the display should listen for window resize events and update automatically (defaults to true)
+
 ### .setElement(element, legendElement)
 
   Sets/updates the main container DOM element, and (optionally), a separate element for the legend.
