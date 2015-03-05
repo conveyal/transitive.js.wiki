@@ -21,6 +21,10 @@ Creates a new Transitive instance. Options include:
 
   Sets/updates the main container DOM element, and (optionally), a separate element for the legend.
 
+### .setRenderer(type)
+
+  Updates the current Renderer used to draw the network. Current supported types are 'default' (the standard network renderer) and 'wireframe' (draws a simplified representation of the graph edges and vertices, useful for testing/debugging).
+
 ### .render()
 
   Creates and renders the transitive network for the currently loaded Transitive data object.
