@@ -16,6 +16,7 @@ Creates a new Transitive instance. Options include:
 * `mapboxId` (String) - an Mapbox tileset id for rendering background tiles (_Deprecated -- use Leaflet with Leaflet.TransitiveLayer_)
 * `zoomEnabled` (Boolean) - whether to enable the display's built-in zoom/pan functionality (defaults to true)
 * `autoResize` (Boolean) - whether the display should listen for window resize events and update automatically (defaults to true)
+* `zoomFactors` (Object Array) - detailed control over zoom-sensitive rendering. See [full documentation](https://github.com/conveyal/transitive.js/wiki/Zoom-Factors). 
 
 ### .setElement(element, legendElement)
 
