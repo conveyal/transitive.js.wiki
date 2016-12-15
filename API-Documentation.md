@@ -4,8 +4,8 @@
 ### Transitive(options)
 
 Creates a new Transitive instance. Options include:
-* `data` (Object) - the Transitive data object to render (see [example](https://github.com/conveyal/transitive.js/blob/map-tiles/test/data/test.js))
-* `styles` (Object) - styles to apply (see [example](https://github.com/conveyal/transitive.js/blob/map-tiles/test/styles.js))
+* `data` (Object) - the Transitive data object to render (see [example](https://github.com/conveyal/transitive-demo/blob/master/data.js))
+* `styles` (Object) - styles to apply (see [example](https://github.com/conveyal/transitive-demo/blob/master/styles.js))
 * `el` (Element) - the DOM element to render the main display to
 * `legendEl` (Element) - the DOM element to render the legend to
 * `drawGrid` (Boolean) - whether to draw a background grid (defaults to false)
